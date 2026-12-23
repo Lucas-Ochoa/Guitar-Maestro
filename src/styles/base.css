@@ -1,0 +1,19 @@
+:root {
+  --color-fondo: #16161a;
+  --color-texto: #f2f2f2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: system-ui, sans-serif;
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  text-align: center;
+}
