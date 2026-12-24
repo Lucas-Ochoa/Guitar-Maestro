@@ -1,0 +1,33 @@
+:root,
+:root[data-tema='mar'] {
+  color-scheme: light;
+  --color-fondo: #c2ceff;
+  --color-texto: #000000;
+  --color-barra: #020d45;
+  --color-texto-barra: #ffffff;
+  --color-tarjeta: #38b6ff;
+  --color-texto-tarjeta: #000000;
+  --color-panel: #ffffff;
+}
+
+:root[data-tema='claro'] {
+  color-scheme: light;
+  --color-fondo: #f4f4f6;
+  --color-texto: #17171a;
+  --color-barra: #ffffff;
+  --color-texto-barra: #17171a;
+  --color-tarjeta: #dcdce3;
+  --color-texto-tarjeta: #17171a;
+  --color-panel: #ffffff;
+}
+
+:root[data-tema='oscuro'] {
+  color-scheme: dark;
+  --color-fondo: #121214;
+  --color-texto: #f2f2f2;
+  --color-barra: #1f1f24;
+  --color-texto-barra: #f2f2f2;
+  --color-tarjeta: #33333b;
+  --color-texto-tarjeta: #f2f2f2;
+  --color-panel: #26262c;
+}
